@@ -1,0 +1,13 @@
+{
+"type": "FeatureCollection",
+"name": "rs",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "OID_": 0, "Name": "Puskesmas Teluk Batang", "FolderPath": "overpass-turbo.eu export", "SymbolID": 0, "AltMode": -1, "Base": 0.0, "Snippet": null, "PopupInfo": null, "HasLabel": -1, "LabelID": 0 }, "geometry": { "type": "Point", "coordinates": [ 109.780617800000073, -1.004822599999954, 0.0 ] } },
+{ "type": "Feature", "properties": { "OID_": 0, "Name": "Puskesmas Pulau Kumbang", "FolderPath": "overpass-turbo.eu export", "SymbolID": 0, "AltMode": -1, "Base": 0.0, "Snippet": null, "PopupInfo": null, "HasLabel": -1, "LabelID": 0 }, "geometry": { "type": "Point", "coordinates": [ 109.842288600000074, -1.07873109999997, 0.0 ] } },
+{ "type": "Feature", "properties": { "OID_": 0, "Name": "Klinik Alam Sehat Lestari (ASRI)", "FolderPath": "overpass-turbo.eu export", "SymbolID": 0, "AltMode": -1, "Base": 0.0, "Snippet": null, "PopupInfo": null, "HasLabel": -1, "LabelID": 0 }, "geometry": { "type": "Point", "coordinates": [ 109.961476, -1.252331799999979, 0.0 ] } },
+{ "type": "Feature", "properties": { "OID_": 0, "Name": "Puskesmas Sukadana", "FolderPath": "overpass-turbo.eu export", "SymbolID": 0, "AltMode": -1, "Base": 0.0, "Snippet": null, "PopupInfo": null, "HasLabel": -1, "LabelID": 0 }, "geometry": { "type": "Point", "coordinates": [ 109.949554100000057, -1.235728599999959, 0.0 ] } },
+{ "type": "Feature", "properties": { "OID_": null, "Name": "RSUD Sultan Muhammad Jamaludin I", "FolderPath": null, "SymbolID": null, "AltMode": null, "Base": null, "Snippet": null, "PopupInfo": null, "HasLabel": null, "LabelID": null }, "geometry": { "type": "Point", "coordinates": [ 109.964780035773828, -1.18168685907621, 0.0 ] } },
+{ "type": "Feature", "properties": { "OID_": null, "Name": "Pustu UPT 7", "FolderPath": null, "SymbolID": null, "AltMode": null, "Base": null, "Snippet": null, "PopupInfo": null, "HasLabel": null, "LabelID": null }, "geometry": { "type": "Point", "coordinates": [ 109.914113871516903, -0.857746808880239, 0.0 ] } }
+]
+}
